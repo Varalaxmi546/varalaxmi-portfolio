@@ -1,0 +1,1 @@
+Add your own photo here, named profile.jpg. The page expects assets/profile.jpg.
